@@ -1,0 +1,14 @@
+
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.bebrastudio.bebraskinmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "bebraskinmod.refmap.json",
+  "client": [
+    "PlayerInfoMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
